@@ -8,7 +8,7 @@ insert_final_newline = true
 tab_width = 2
 trim_trailing_whitespace = true
 
-[*.cs]
+[*.{cs,razor}]
 csharp_indent_case_contents_when_block = false
 csharp_indent_labels = no_change
 csharp_new_line_before_open_brace = none
