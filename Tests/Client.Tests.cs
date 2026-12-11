@@ -20,7 +20,7 @@ public class ClientTests(TestContext testContext) {
 			Name = "Akismet",
 			Role = AuthorRole.Administrator,
 			Url = new Uri("https://cedric-belin.fr"),
-			UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:156.0) Gecko/20100101 Firefox/156.0"
+			UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
 		}) {
 		Content = "I'm testing out the Service API.",
 		Referrer = new Uri("https://www.nuget.org/packages/Belin.Akismet"),
