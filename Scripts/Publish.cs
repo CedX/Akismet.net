@@ -2,8 +2,8 @@
 #:include Tools.cs
 using static Tools;
 
-if (IsRelease) StartProcess("dotnet", "Scripts/Default.cs --release");
-else WriteError(@"The ""--release"" switch must be set!");
+if (IsRelease) StartProcess("dotnet", "Scripts/Default.cs -Release");
+else WriteError(@"The ""-Release"" switch must be set!");
 
 WriteOutput("Tagging the repository...");
 StartProcess("git", $"tag v{Tools.Version}");
